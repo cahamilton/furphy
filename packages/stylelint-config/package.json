@@ -1,6 +1,6 @@
 {
   "name": "@cahamilton/stylelint-config",
-  "version": "1.2.14",
+  "version": "1.2.15",
   "description": "Configuration for Stylelint",
   "author": "Carl Hamilton <github@carlhamilton.dev>",
   "homepage": "https://github.com/cahamilton/furphy#readme",
@@ -43,8 +43,8 @@
     "stylelint-config-standard-scss": "^18.0.0"
   },
   "devDependencies": {
-    "@cahamilton/eslint-config": "^1.2.14",
-    "@cahamilton/prettier-config": "^1.2.14"
+    "@cahamilton/eslint-config": "^1.2.15",
+    "@cahamilton/prettier-config": "^1.2.15"
   },
   "peerDependencies": {
     "stylelint": "^18.0.0"
